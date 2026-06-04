@@ -1,0 +1,59 @@
+{
+  "siteId": "touching-moments-on-journey",
+  "generatedAt": "2026-06-04T11:33:46.693952",
+  "categories": [
+    "beginner-touching-moments-on-journey",
+    "advanced-touching-moments-on-journey",
+    "tips-touching-moments-on-journey",
+    "history-touching-moments-on-journey",
+    "trending-touching-moments-on-journey",
+    "tutorials-touching-moments-on-journey"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-touching-moments-on-journey",
+      "category_name": "Beginner Touching Moments on Journey"
+    },
+    {
+      "category_slug": "advanced-touching-moments-on-journey",
+      "category_name": "Advanced Touching Moments on Journey"
+    },
+    {
+      "category_slug": "tips-touching-moments-on-journey",
+      "category_name": "Touching Moments on Journey Tips"
+    },
+    {
+      "category_slug": "history-touching-moments-on-journey",
+      "category_name": "Touching Moments on Journey History"
+    },
+    {
+      "category_slug": "trending-touching-moments-on-journey",
+      "category_name": "Trending Touching Moments on Journey"
+    },
+    {
+      "category_slug": "tutorials-touching-moments-on-journey",
+      "category_name": "Touching Moments on Journey Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "touching-moments-on-journey",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "sidebar",
+    "site_title": "Touching Moments on Journey Central",
+    "articles_per_row": 4
+  }
+}
